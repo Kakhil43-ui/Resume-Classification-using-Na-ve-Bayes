@@ -1,0 +1,1 @@
+Aspiring data scientist. Built a house price model with Python, pandas and scikit-learn. Comfortable with SQL, statistics and data visualization. Internship analysing sales datasets.
